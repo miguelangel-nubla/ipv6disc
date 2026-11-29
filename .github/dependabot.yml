@@ -1,7 +1,10 @@
 version: 2
+# Work goes to dev, and reaches main when it is released: so do the updates. On dev, CI writes the
+# hash of the Go modules for Nix that a change of go.sum needs; a pull request is not written to.
 updates:
   - package-ecosystem: gomod
     directory: /
+    target-branch: dev
     schedule:
       interval: weekly
     commit-message:
@@ -12,6 +15,7 @@ updates:
           - golang.org/x/*
   - package-ecosystem: github-actions
     directory: /
+    target-branch: dev
     schedule:
       interval: weekly
     commit-message:
