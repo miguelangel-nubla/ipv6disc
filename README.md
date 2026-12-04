@@ -1,5 +1,10 @@
 # ipv6disc: host discovery
 
+> [!IMPORTANT]
+> **ipv6disc is retired, and this repository is archived.** Its discovery is a part of [ipv6ddns](https://github.com/miguelangel-nubla/ipv6ddns) from 0.32.0, rewritten in Rust: ipv6ddns with no tasks does what the ipv6disc command did, and `ipv6ddns --live` shows the hosts. [From ipv6disc](https://github.com/miguelangel-nubla/ipv6ddns/blob/main/docs/migration.md#from-ipv6disc) says what became of the configuration, the flags, the log, the image and the library.
+>
+> The last release, 0.24.3, its image and its Homebrew formula stay as they are, and get no fixes. The Go library has no successor.
+
 [![ci](https://github.com/miguelangel-nubla/ipv6disc/actions/workflows/ci.yaml/badge.svg)](https://github.com/miguelangel-nubla/ipv6disc/actions/workflows/ci.yaml)
 [![release](https://img.shields.io/github/v/release/miguelangel-nubla/ipv6disc)](https://github.com/miguelangel-nubla/ipv6disc/releases/latest)
 [![Go Reference](https://pkg.go.dev/badge/github.com/miguelangel-nubla/ipv6disc.svg)](https://pkg.go.dev/github.com/miguelangel-nubla/ipv6disc)
